@@ -33,7 +33,7 @@ Servicio web en la nube donde un agente de soporte pega el correo, la queja o el
 - Evaluación: Accuracy, reporte de clasificación con F1-Score, matrices de confusión y prueba con 3 tickets redactados manualmente.
 
 
-
+Extra En la Opción B, el punto 4 de exportación pide guardar el modelo junto con el tokenizador o vocabulario necesario para inferencia. Cuenta como parte del modelo exportado, por eso esta agregado
 
 ## Ejecución local
 
