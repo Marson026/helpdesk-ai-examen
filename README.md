@@ -1,4 +1,4 @@
-# 🎫 HelpDesk AI — Enrutador Inteligente de Tickets
+# HelpDesk AI — Enrutador Inteligente de Tickets
 
 ### 🔗 Aplicación desplegada: **[https://enrutador-tickets-uth.streamlit.app](https://enrutador-tickets-uth.streamlit.app)**
 
@@ -32,20 +32,8 @@ Servicio web en la nube donde un agente de soporte pega el correo, la queja o el
 - Optimizador Adam, pérdida `sparse_categorical_crossentropy`, entrenamiento en GPU con parada temprana.
 - Evaluación: Accuracy, reporte de clasificación con F1-Score, matrices de confusión y prueba con 3 tickets redactados manualmente.
 
-| Métrica (conjunto de prueba) | Departamento | Prioridad |
-|---|---|---|
-| Accuracy | 57.7% | 61.4% |
 
-## Estructura del repositorio
 
-```
-├── app.py                  # Aplicación web en Streamlit
-├── notebook_examen.ipynb   # Notebook ejecutado en Google Colab
-├── modelo.keras            # Modelo entrenado
-├── tokenizador.json        # Vocabulario, longitud máxima y etiquetas para la inferencia
-├── requirements.txt        # Librerías para la nube
-└── README.md
-```
 
 ## Ejecución local
 
