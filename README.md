@@ -1,6 +1,6 @@
 # 🎫 HelpDesk AI — Enrutador Inteligente de Tickets
 
-### 🔗 Aplicación desplegada: **[https://helpdesk-ai-examen.streamlit.app](https://helpdesk-ai-examen.streamlit.app)**
+### 🔗 Aplicación desplegada: **[https://enrutador-tickets-uth.streamlit.app](https://enrutador-tickets-uth.streamlit.app)**
 
 **Asignatura:** Computación en la Nube — Ing. Asalia Zavala
 **Estudiante:** Marlon Jared Saenz Blanco — 202230010131
@@ -20,8 +20,8 @@ Servicio web en la nube donde un agente de soporte pega el correo, la queja o el
 
 | Etapa | Herramienta | Resultado |
 |---|---|---|
-| Datos | Kaggle — [Customer Support Ticket Dataset](https://www.kaggle.com/datasets/tobiasbueck/multilingual-customer-support-tickets) | Tickets en español etiquetados con departamento y prioridad |
-| Modelo | Google Colab (GPU) | `notebook_examen.ipynb` ejecutado, `modelo.keras`, `tokenizador.json` |
+| Datos | Kaggle — [Customer Support Ticket Dataset](https://www.kaggle.com/datasets/tobiasbueck/multilingual-customer-support-tickets) | 812 tickets en español etiquetados con departamento y prioridad |
+| Modelo | Google Colab (GPU T4) | `notebook_examen.ipynb` ejecutado, `modelo.keras`, `tokenizador.json` |
 | Repositorio | GitHub | Este repositorio |
 | Servicio web | Streamlit Community Cloud | `app.py` |
 
@@ -31,6 +31,10 @@ Servicio web en la nube donde un agente de soporte pega el correo, la queja o el
 - Red neuronal en TensorFlow/Keras con dos salidas: `Embedding` → `GlobalAveragePooling1D` → `Dense(128)` + `Dropout` → `Dense(softmax)` para **departamento** y `Dense(softmax)` para **prioridad**.
 - Optimizador Adam, pérdida `sparse_categorical_crossentropy`, entrenamiento en GPU con parada temprana.
 - Evaluación: Accuracy, reporte de clasificación con F1-Score, matrices de confusión y prueba con 3 tickets redactados manualmente.
+
+| Métrica (conjunto de prueba) | Departamento | Prioridad |
+|---|---|---|
+| Accuracy | 57.7% | 61.4% |
 
 ## Estructura del repositorio
 
